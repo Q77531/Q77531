@@ -4,20 +4,66 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 「Q的截面」：每期切开一个 Obsidian 流程，看看里面怎么运作。
 
+<img src="assets/qsection-cover.png" width="360" alt="Q的截面封面">
+
 ## Q-Section
 
-自建 Obsidian 插件：把笔记库拆成可操作的界面、日历和路由。
+自建 Obsidian 插件。当前版本 **0.17.5**。
 
 - **Q 截面**：只读六模块，项目 / 领域 / 内容 / 任务 / 复习状态一眼看完。
 - **Q 操作台**：专注、打卡、速记、写作目标、关系、新建、路由和体检。
 - **Q 日历**：月 / 周 / 3 天 / 日视图；日程、倒数日与专注计时联动。
-- **Desktop Pet**：四个工作区入口、情绪日 / 月视图、透镜观察与行走动画。
+- **自动路由**：读 frontmatter 的 `type` / `status` / `topic` / `content_stage`，用 Obsidian FileManager 移动文件。
+- **主题**：Q 独立浅色 / 深色 / 玻璃主题，不覆盖原主题。
+- **复习**：`review_status / review_round / last_review / next_review` 统一口径，Q 截面、学习总览和英语 / 高数 Base 一致。
 
-<img src="assets/desktop-pet.png" width="180" alt="Q Section Desktop Pet">
+### 安装 / 更新
+
+1. 把分发包里的 `main.js`、`styles.css`、`manifest.json` 放入 `<vault>/.obsidian/plugins/qsection/`。
+2. 重启 Obsidian，在社区插件中启用 Q-Section。
+3. 更新时替换这三个文件，保留 `data.json`。
+
+### 更新记录
+
+- **0.17.5**：复习口径统一；Q 截面待复习全部显示 / 英语数学交错 / 内部滚动；新增「学习卡」入口。
+- **0.17.4**：Q 截面复习到期视图、学习总览 / 英语 / 高数 Base 的 due 公式。
+- **0.17.3**：Q 日历专注胶囊 / 面板 / 专注集；计划与实际双行覆盖。
+- **0.17.2**：重叠日程并排，按 lane 分栏。
+- **0.17.1**：四视图共享 focusDate；日程弹窗打开日笔记。
+- **0.17.0**：月 / 日视图、倒数日 / 生日、Q 主题按钮。
+
+## Desktop Pet
+
+Q-Section 的桌面伙伴。当前版本 **1.1.8**。
+
+<img src="assets/desktop-pet.png" width="180" alt="Desktop Pet">
+
+- 四个工作区快捷入口：日常 / 英语 / 高数 / 读书。
+- 情绪时间轴：日 / 月视图。
+- 待机：透镜盖住左眼观察；折臂持尺在胸前小幅画线。
+- 行走：左右脚交替。
+- 情绪日志路径、工作区名可在插件设置里改；`data.json` 不提交。
+
+### 安装 / 更新
+
+1. 把 `manifest.json`、`main.js`、`styles.css`、`pet.png`、`pet-idle.gif`、`pet-walk.gif` 放入 `<vault>/.obsidian/plugins/desktop-pet/`。
+2. 重启 Obsidian，在社区插件中启用 Desktop Pet。
+3. 更新时替换插件文件，保留 `data.json`。
+
+### 更新记录
+
+- **1.1.8**：情绪日志路径、四个工作区名改为设置项；公开源码不再写死个人路径。
+- **1.1.7**：透镜盖眼停留；尺子动作收敛。
+- **1.1.6**：两个待机动作交替；透镜 / 折臂持尺。
+- **1.1.5**：名称、尺寸、待机 / 行走 GIF。
+
+## 获取
 
 源码与分发包为私有开发。公开介绍：https://q77531.github.io/#plugin
 
+获取、授权和更新说明请通过小红书 / B站 / 公众号「Q的截面」联系。
+
 ## Repositories
 
-- [Q-Section](https://q77531.github.io/) — plugin introduction, updates, and access. Source and distribution are private.
+- [Q-Section 介绍站](https://q77531.github.io/) — plugin introduction, updates, and access.
 - [Obsidian forum](https://forum.obsidian.md/u/qsection)
