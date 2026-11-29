@@ -65,7 +65,7 @@ Q-Section 的桌面伙伴。当前版本 **1.1.8**。
 
 打赏：https://q77531.github.io/#support
 
-也可以在小红书 / B站 / 公众号「Q的截面」私信联系。
+也可以在小红书（<a href="https://xhslink.cn/o/8Wc3BM7jurz">主页</a>）/ B站（<a href="https://b23.tv/naQyCbb">空间</a>）/ 公众号「Q的截面」私信联系。
 
 ## Repositories
 
