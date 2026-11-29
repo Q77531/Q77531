@@ -6,5 +6,5 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Repositories
 
-- [qsection](https://github.com/Q77531/qsection) — HTML templates, cover assets, and Q-Section plugin docs.
+- [Q-Section](https://q77531.github.io/) — plugin introduction, updates, and access. Source and distribution are private.
 - [Obsidian forum](https://forum.obsidian.md/u/qsection)
