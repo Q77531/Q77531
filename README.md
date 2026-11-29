@@ -63,6 +63,8 @@ Q-Section 的桌面伙伴。当前版本 **1.1.8**。
 
 购买 / 授权：QQ `3605153474`，或扫码微信好友；微信支付 / 支付宝收款码、完整购买说明见 https://q77531.github.io/#buy
 
+首发学生价（截至 2027-02-28）：Q-Section ¥49 / Desktop Pet ¥9 / 套装 ¥55；之后恢复 ¥69 / ¥19 / ¥79。个人授权，最多 2 台设备，含 1 年更新。
+
 打赏：https://q77531.github.io/#support
 
 也可以在小红书（<a href="https://xhslink.cn/o/8Wc3BM7jurz">主页</a>）/ B站（<a href="https://b23.tv/naQyCbb">空间</a>）/ 公众号「Q的截面」私信联系。
