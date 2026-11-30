@@ -38,24 +38,26 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Desktop Pet
 
-Q-Section 的桌面伙伴。当前版本 **1.1.8**。
+Q-Section 的桌面伙伴。当前版本 **1.1.9**。
 
 <img src="assets/desktop-pet.png" width="180" alt="Desktop Pet">
 
 - 四个工作区快捷入口：日常 / 英语 / 高数 / 读书。
 - 情绪时间轴：日 / 月视图。
+- 形象：设置里切换 Q · 年轮切片师 / 彩虹猫。
 - 待机：透镜盖住左眼观察；折臂持尺在胸前小幅画线。
 - 行走：左右脚交替。
 - 情绪日志路径、工作区名可在插件设置里改；`data.json` 不提交。
 
 ### 安装 / 更新
 
-1. 把 `manifest.json`、`main.js`、`styles.css`、`pet.png`、`pet-idle.gif`、`pet-walk.gif` 放入 `<vault>/.obsidian/plugins/desktop-pet/`。
+1. 把 `manifest.json`、`main.js`、`styles.css`、`pet.png`、`pet-idle.gif`、`pet-walk.gif`、`pet.gif` 放入 `<vault>/.obsidian/plugins/desktop-pet/`。
 2. 重启 Obsidian，在社区插件中启用 Desktop Pet。
 3. 更新时替换插件文件，保留 `data.json`。
 
 ### 更新记录
 
+- **1.1.9**：新增形象切换：Q · 年轮切片师 / 彩虹猫；切换立即生效并保留 `data.json`。
 - **1.1.8**：情绪日志路径、四个工作区名改为设置项；源码不再写死个人路径。
 - **1.1.7**：透镜盖眼停留；尺子动作收敛。
 - **1.1.6**：两个待机动作交替；透镜 / 折臂持尺。
