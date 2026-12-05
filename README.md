@@ -8,11 +8,11 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Q-Section
 
-自建 Obsidian 插件。当前版本 **0.18.2**。
+自建 Obsidian 插件。当前版本 **0.18.3**。
 
 - **Q 截面**：只读六模块，项目 / 领域 / 内容 / 任务 / 复习状态一眼看完。
 - **Q 操作台**：专注、打卡、速记、写作目标、关系、新建、路由和体检。
-- **Q 日历**：月 / 周 / 3 天 / 日视图；日程、倒数日与专注计时联动。
+- **Q 日历**：月 / 周 / 3 天 / 日视图；日程、倒数日与专注计时联动；日程可导出 `.ics` 到手机日历（Apple / Google / Outlook / Android）。
 - **Q 阅读**：EPUB 书架、目录、章节阅读、进度、四色划线 / 读后感；阅读笔记写入 `03_Resources/阅读/`，`routing: false`。
 - **自动路由**：读 frontmatter 的 `type` / `status` / `topic` / `content_stage`，用 Obsidian FileManager 移动文件。
 - **主题**：Q 独立浅色 / 深色 / 玻璃主题，不覆盖原主题；Q 阅读跟随 Q-Section 主题。
@@ -26,6 +26,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ### 更新记录
 
+- **0.18.3**：Q 日历新增「导出」：当前视图 / 未来一个月 / 一季度 / 半年 / 一年，生成标准 `.ics`；只导 `### 今日安排` 日程块，排除专注记录；定时日程可选 0 / 5 / 10 / 15 / 30 分钟提醒；Apple / Google / Outlook / Android 通用。
 - **0.18.2**：新增 Q 阅读：EPUB 书架、目录、章节阅读、进度、四色划线 / 读后感；阅读笔记写入 `03_Resources/阅读/`，`routing: false`；深色模式对比度修复。
 - **0.18.1**：Q 阅读正文可选、封面 / 重置、已有高亮、四色 / 可选读后感、高亮笔记列表与角标。
 - **0.18.0**：Q 阅读首版入口。
