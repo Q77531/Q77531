@@ -4,7 +4,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 「Q的截面」：每期切开一个 Obsidian 流程，看看里面怎么运作。
 
-<img src="assets/qsection-cover.png" width="360" alt="Q的截面封面">
+<img src="assets/q-brand-og.png" width="720" alt="Q的截面 / Q Section">
 
 ## Q-Section
 
