@@ -8,7 +8,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Q-Section
 
-自建 Obsidian 插件。当前版本 **0.21.0**。
+自建 Obsidian 插件。当前版本 **0.21.1**。
 
 - **Q 截面**：只读六模块，项目 / 领域 / 内容 / 任务 / 复习状态一眼看完。
 - **Q 操作台**：专注、打卡、速记、写作目标、关系、新建、路由和体检；最近专注记录可改开始 / 结束时间（支持跨天）/ 删除单条，新建里可批量建日志、按星期几铺固定时间块。
@@ -29,6 +29,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ### 更新记录
 
+- **0.21.1**：抖音收藏翻页（Cursor / HasMore，max_pages 默认 20）；Q Digest 默认模型 `deepseek-flash`；教程第 11 章改为小白路线。
 - **0.21.0**：Q Digest 客户版工具包：Starter 带 `06_System/工具/收件箱/` + `06_System/工具/Q-Digest/`；`setup.cmd` 检查依赖；插件设置脚本 / Python / 输出目录 / Whisper / cookie 浏览器；深档输出 `type: note`。
 - **0.20.2**：修复「插入总页自动清单」：索引按 `topic` 列出并排除当前页；MOC 按 `related`，兼容单条链接与列表；已有标题原地更新。
 - **0.20.1**：新增「插入总页自动清单」：MOC / 索引页插入原生 Base 块；插入一次即可，不需要自己建 `.base` 文件。
