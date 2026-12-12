@@ -8,7 +8,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Q-Section
 
-自建 Obsidian 插件。当前版本 **0.20.2**。
+自建 Obsidian 插件。当前版本 **0.21.0**。
 
 - **Q 截面**：只读六模块，项目 / 领域 / 内容 / 任务 / 复习状态一眼看完。
 - **Q 操作台**：专注、打卡、速记、写作目标、关系、新建、路由和体检；最近专注记录可改开始 / 结束时间（支持跨天）/ 删除单条，新建里可批量建日志、按星期几铺固定时间块。
@@ -17,6 +17,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 - **Q 阅读**：EPUB 书架、目录、章节阅读、进度、四色划线 / 读后感；EPUB 链接 / 文件树双击直接进入 Q 阅读，书架随新增 / 删除 / 重命名 EPUB 自动刷新；阅读笔记写入 `03_Resources/阅读/`，`routing: false`。
 - **自动路由**：读 frontmatter 的 `type` / `status` / `topic` / `content_stage`，用 Obsidian FileManager 移动文件。
 - **总页自动清单**：MOC / 索引页可插入原生 Base 块；索引按 `topic` 列出并排除当前页，MOC 按 `related` 列出；已有标题原地更新，不需要自己建 `.base` 文件。
+- **Q Digest 工具包（可选）**：收件箱把 B站收藏夹 / 抖音收藏变成待编译队列，Q 操作台深度编译成笔记；Starter 自带脚本和 `setup.cmd`，插件设置可改脚本 / Python / 输出目录 / Whisper。
 - **主题**：Q 独立浅色 / 深色 / 玻璃主题，不覆盖原主题；Q 阅读和 Q 复盘跟随 Q-Section 主题。
 - **复习**：`review_status / review_round / last_review / next_review` 统一口径，Q 截面、学习总览和英语 / 高数 Base 一致。
 
@@ -28,6 +29,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ### 更新记录
 
+- **0.21.0**：Q Digest 客户版工具包：Starter 带 `06_System/工具/收件箱/` + `06_System/工具/Q-Digest/`；`setup.cmd` 检查依赖；插件设置脚本 / Python / 输出目录 / Whisper / cookie 浏览器；深档输出 `type: note`。
 - **0.20.2**：修复「插入总页自动清单」：索引按 `topic` 列出并排除当前页；MOC 按 `related`，兼容单条链接与列表；已有标题原地更新。
 - **0.20.1**：新增「插入总页自动清单」：MOC / 索引页插入原生 Base 块；插入一次即可，不需要自己建 `.base` 文件。
 - **0.19.4**：Checkbox 汇总默认纳入日笔记 `### 今日待办`，所有有未完成复选框的文件全部列出；「Checkbox 汇总」标题右侧新增「包含系统 / 日志」胶囊开关，打开后扫描全库（仍排除 `.trash/` / `.obsidian/`）。
