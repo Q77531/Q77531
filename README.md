@@ -8,7 +8,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Q-Section
 
-自建 Obsidian 插件。当前版本 **0.21.5**。
+自建 Obsidian 插件。当前版本 **0.21.6**。
 
 - **Q 截面**：只读六模块，项目 / 领域 / 内容 / 任务 / 复习状态一眼看完。
 - **Q 操作台**：专注、打卡、速记、写作目标、关系、新建、路由和体检；最近专注记录可改开始 / 结束时间（支持跨天）/ 删除单条，新建里可批量建日志、按星期几铺固定时间块。
@@ -17,6 +17,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 - **Q 阅读**：EPUB 书架、目录、章节阅读、进度、四色划线 / 读后感；EPUB 链接 / 文件树双击直接进入 Q 阅读，书架随新增 / 删除 / 重命名 EPUB 自动刷新；阅读笔记写入 `03_Resources/阅读/`，`routing: false`。
 - **自动路由**：读 frontmatter 的 `type` / `status` / `topic` / `content_stage`，用 Obsidian FileManager 移动文件。
 - **总页自动清单**：MOC / 索引页可插入原生 Base 块；索引按 `topic` 列出并排除当前页，MOC 按 `related` 列出；0.21.5 起可选通用 / 课程 / 播客待看 / 视频清单 / 自定义附加过滤；已有标题原地更新，不需要自己建 `.base` 文件。
+- **文化视频深编译（0.21.6）**：Info 页自动加「我的读后感想」嵌入；落库时自动在「视频读后感想」补对应小节，行动 / 问题从摘要 seed，判断待补；已有标题跳过。
 - **Q Digest 工具包（可选）**：收件箱把 B站收藏夹 / 抖音收藏变成待编译队列，Q 操作台深度编译成笔记；Starter 自带脚本和 `setup.cmd`，插件设置可改脚本 / Python / 输出目录 / Whisper。
 - **主题**：Q 独立浅色 / 深色 / 玻璃主题，不覆盖原主题；Q 阅读和 Q 复盘跟随 Q-Section 主题。
 - **复习**：`review_status / review_round / last_review / next_review` 统一口径，Q 截面、学习总览和英语 / 高数 Base 一致。
@@ -29,6 +30,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ### 更新记录
 
+- **0.21.6**：文化视频深编译自动生成读后感想入口。Q Digest 生成的 Info 页自动加「我的读后感想」嵌入；落库时自动在「视频读后感想」补对应小节（对应 Info + MOC，行动 / 问题从摘要 seed，判断待补），已有标题跳过；文化视频 related 指向视频 MOC。
 - **0.21.5**：总页自动清单支持预设与自定义附加过滤（通用 / 课程 / 播客待看 / 视频清单 / 自定义）；命令和 Q 操作台按钮共用弹窗；仍只插内联 `base`，不新建 `.base` 文件。
 - **0.21.4**：Q Digest 关键帧模式：幻灯片视频默认 `settle`，talking-head 保留 `keyword`；最后一节自动避开黑屏；设置 → Q Digest 可选 auto / settle / keyword。
 - **0.21.3**：新增 `douyin-login.cmd`；`setup.cmd` 检查 douyin-open-cli；B站收藏夹排查。
