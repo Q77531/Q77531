@@ -8,7 +8,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Q-Section
 
-自建 Obsidian 插件。当前版本 **0.21.3**。
+自建 Obsidian 插件。当前版本 **0.21.4**。
 
 - **Q 截面**：只读六模块，项目 / 领域 / 内容 / 任务 / 复习状态一眼看完。
 - **Q 操作台**：专注、打卡、速记、写作目标、关系、新建、路由和体检；最近专注记录可改开始 / 结束时间（支持跨天）/ 删除单条，新建里可批量建日志、按星期几铺固定时间块。
@@ -29,6 +29,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ### 更新记录
 
+- **0.21.4**：Q Digest 关键帧模式：幻灯片视频默认 `settle`，talking-head 保留 `keyword`；最后一节自动避开黑屏；设置 → Q Digest 可选 auto / settle / keyword。
 - **0.21.3**：新增 `douyin-login.cmd`；`setup.cmd` 检查 douyin-open-cli；B站收藏夹排查。
 - **0.21.2**：Q Digest API 设置（Base URL / API Key / Model）；没有 Claudian / Claude Code 也能深度编译；轻编译按 `claude` 是否存在自动隐藏。
 - **0.21.1**：抖音收藏翻页（Cursor / HasMore，max_pages 默认 20）；Q Digest 默认模型 `deepseek-flash`；教程第 11 章改为小白路线。
