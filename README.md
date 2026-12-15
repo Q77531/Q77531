@@ -70,33 +70,34 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 
 ## Desktop Pet
 
-Q-Section 的桌面伙伴。当前版本 **1.1.12**。
+Q-Section 的桌面伙伴。当前版本 **1.1.13**。
 
 <img src="assets/desktop-pet.png" width="180" alt="Desktop Pet">
 
 - 四个工作区快捷入口：日常 / 英语 / 高数 / 读书。
 - 情绪时间轴：日 / 月视图。
-- 形象：设置里切换 Q · 年轮切片师 / 彩虹猫。
+- 形象：Q · 年轮切片师（原创形象，`pet.png` + `pet-idle.gif` + `pet-walk.gif`）。
 - 待机：透镜盖住左眼观察；折臂持尺在胸前小幅画线。
 - 行走：左右脚交替。
-- 查词 / 翻译：选中英文单词或句子，弹出有道释义或 MyMemory 译文。
+- 查词：选中英文单词或句子，命令面板执行「查词 / 打开欧路（选中内容）」；不内置第三方在线词典或机翻。
 - Markdown 生词本：单词可存入指定笔记，默认 `Vocabulary.md`。
-- 用欧路查：单词弹窗可打开欧路词典查询；句子译文可复制。
-- 欧路生词本（可选）：token 存本机安全存储；支持刷新 / 新建分组，查词时可按次选择。
+- 用欧路查：单词弹窗可走欧路官方深链打开欧路词典；句子可复制后到欧路或其他工具处理。
+- 欧路生词本（可选）：使用欧路官方 OpenAPI，token 存本机安全存储；支持刷新 / 新建分组，查词时可按次选择。
 - 情绪日志路径、工作区名可在插件设置里改；`data.json` 不提交。
 
 ### 安装 / 更新
 
-1. 把 `manifest.json`、`main.js`、`styles.css`、`pet.png`、`pet-idle.gif`、`pet-walk.gif`、`pet.gif` 放入 `<vault>/.obsidian/plugins/desktop-pet/`。
+1. 把 `manifest.json`、`main.js`、`styles.css`、`pet.png`、`pet-idle.gif`、`pet-walk.gif` 放入 `<vault>/.obsidian/plugins/desktop-pet/`。
 2. 重启 Obsidian，在社区插件中启用 Desktop Pet。
 3. 更新时替换插件文件，保留 `data.json`。
 
 ### 更新记录
 
+- **1.1.13**：合规清理：移除有道非官方词典接口、MyMemory 免费机翻与第三方彩虹猫形象；查词只保留欧路官方深链、本地 Markdown 生词本与用户自有 token 的欧路官方 OpenAPI。
 - **1.1.12**：单词弹窗新增「用欧路查」官方深链；句子译文可复制。
 - **1.1.11**：欧路生词本分组：设置里刷新 / 新建分组，查词弹窗按次选择。
 - **1.1.10**：修复查词失败；新增 Markdown 生词本；欧路 token 改存本机安全存储。
-- **1.1.9**：新增形象切换：Q · 年轮切片师 / 彩虹猫；切换立即生效并保留 `data.json`。
+- **1.1.9**：新增形象切换（1.1.13 已移除第三方形象）。
 - **1.1.8**：情绪日志路径、四个工作区名改为设置项；源码不再写死个人路径。
 - **1.1.7**：透镜盖眼停留；尺子动作收敛。
 - **1.1.6**：两个待机动作交替；透镜 / 折臂持尺。
@@ -109,6 +110,8 @@ Q-Section 的桌面伙伴。当前版本 **1.1.12**。
 新手教程：https://q77531.github.io/guide.html
 
 购买 / 授权：QQ `3605153474`，或扫码微信好友；微信支付 / 支付宝收款码、完整购买说明见 https://q77531.github.io/#buy
+
+授权协议与售后：https://q77531.github.io/terms.html · 隐私说明：https://q77531.github.io/privacy.html
 
 不买也可以加好友聊 Obsidian、拆你的库、问插件问题；加好友不收费。
 
