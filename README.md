@@ -14,7 +14,7 @@ Vehicle engineering student. Obsidian + AI workflows, cut open.
 - **Q 截面**：只读六模块，项目 / 领域 / 内容 / 任务 / 复习状态一眼看完。
 - **Q 操作台**：今日待办（直接读写日笔记 `### 今日待办`：打勾 / 新建 / 删除，可切日期）、专注（默认折叠为胶囊条，折叠时显示状态 / 时间）、打卡、速记（最近速记为按钮弹窗；收藏 / 写作 / 草稿页签默认折叠为胶囊条）、写作目标、关系、新建、路由和体检；专注集合与最近专注记录收成两个弹窗按钮，新建里可批量建日志、按星期几铺固定时间块；工具区默认折叠为两列胶囊条；折叠三角标为橙色。
 - **Obsidian 1.16 联动（0.23.0）**：笔记内链右键「在 Q 操作台打开」；笔记属性右键「在 Q 操作台打开当前页 / 按 Q 规则路由当前文件」；Q 操作台 → 新建 → 空白笔记（遵循 Obsidian 默认新笔记位置与默认模板）；全部命令带中英文别名，手机端可加到 Navigation / Editor toolbar；支持 `obsidian://q-capture` 协议速记。
-- **手机语音速记（0.23.1）**：iPhone Quick Capture 捕获位置（日笔记 + `### 快速捕捉` + 模板 `速记-语音.md`）或快捷指令 `obsidian://q-capture` URL 方案；锁屏 / 灵动岛 Live Activity 点 ✓ 保存；连续速记块无空行也不会被合并解析（0.23.1 修复）。教程：https://q77531.github.io/guide/12-voice-capture.html
+- **手机语音速记（0.23.1）**：iPhone Quick Capture 捕获位置（日笔记 + `### 快速捕捉` + 模板 `速记-语音.md`）或快捷指令 `obsidian://q-capture` URL 方案；锁屏 / 灵动岛 Live Activity 点 ✓ 保存；连续速记块无空行也不会被合并解析（0.23.1 修复）。教程：https://qsection-docs.pages.dev/guide/12-voice-capture
 - **Q 日历**：月 / 周 / 3 天 / 日视图；日程、倒数日与专注计时联动；日程可导出 `.ics` 到手机日历（Apple / Google / Outlook / Android）；0.24.4 起也读今日待办（有 `startTime` 进时间轴、没时间进全天、已完成淡显、点击打开来源，不导出 `.ics`）。
 - **Q 复盘**：日 / 周 / 月 / 季 / 年复盘；日复盘写今日经过、做成 / 卡点 / 明天和状态；周 / 月 / 季 / 年写三项判断、列出子复盘卡片，并有本期现场统计；今日现场显示全部日程、专注、打卡、速记和待办；只写复盘段，不碰速记、日程、打卡、任务状态。月 / 季 / 年按日历边界（闰年 2 月 29 天、全年 366 天），周按 ISO 8601 / GB/T 7408 周年；任务完成时自动勾选日笔记待办行。
 - **Q 阅读**：EPUB 书架、目录、章节阅读、进度、四色划线 / 读后感；EPUB 链接 / 文件树双击直接进入 Q 阅读，书架随新增 / 删除 / 重命名 EPUB 自动刷新；阅读笔记写入 `03_Resources/阅读/`，`routing: false`。
@@ -127,13 +127,13 @@ Q-Section 的桌面伙伴。当前版本 **1.1.16**。
 
 ## 获取
 
-源码与分发包为私有开发。公开介绍：https://q77531.github.io/#plugin
+源码与分发包为私有开发。公开介绍：https://qsection-docs.pages.dev/#features
 
-新手教程：https://q77531.github.io/guide.html
+新手教程：https://qsection-docs.pages.dev/guide
 
-购买 / 授权：QQ `3605153474`，或扫码微信好友；微信支付 / 支付宝收款码、完整购买说明见 https://q77531.github.io/#buy
+购买 / 授权：QQ `3605153474`，或扫码微信好友；微信支付 / 支付宝收款码、完整购买说明见 https://qsection-docs.pages.dev/#buy
 
-授权协议与售后：https://q77531.github.io/terms.html · 隐私说明：https://q77531.github.io/privacy.html
+授权协议与售后：https://qsection-docs.pages.dev/terms · 隐私说明：https://qsection-docs.pages.dev/privacy
 
 不买也可以加好友聊 Obsidian、拆你的库、问插件问题；加好友不收费。
 
@@ -147,11 +147,11 @@ Q-Section 的桌面伙伴。当前版本 **1.1.16**。
 
 更新通过分发包，不自动更新；购买后加入更新名单，更新时保留自己的 `data.json`。
 
-打赏：https://q77531.github.io/#support
+打赏：https://qsection-docs.pages.dev/#support
 
 也可以在小红书（<a href="https://xhslink.cn/o/8Wc3BM7jurz">主页</a>）/ B站（<a href="https://b23.tv/naQyCbb">空间</a>）/ 公众号「Q的截面」私信联系。
 
 ## Repositories
 
-- [Q-Section 介绍站](https://q77531.github.io/) — plugin introduction, updates, and access.
+- [Q-Section 介绍站](https://qsection-docs.pages.dev/) — plugin introduction, updates, and access.
 - [Obsidian forum](https://forum.obsidian.md/u/qsection)
